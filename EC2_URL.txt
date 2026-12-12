@@ -1,0 +1,17 @@
+MOVIETIME EC2 WEBSITE URL
+========================
+
+Website URL:
+http://44.200.237.139:3000
+
+Health check URL:
+http://44.200.237.139:3000/api/health
+
+Movie list API URL:
+http://44.200.237.139:3000/api/movies
+
+IMPORTANT:
+1. This URL uses the EC2 Public IPv4 address provided for this project.
+2. Allow inbound TCP port 3000 in the EC2 Security Group.
+3. Keep the Node.js application running.
+4. If the EC2 instance receives a different public IP after restart, update these URLs.

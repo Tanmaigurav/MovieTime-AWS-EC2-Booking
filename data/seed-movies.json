@@ -1,0 +1,92 @@
+[
+  {
+    "id": "seed-pushpa",
+    "title": "Pushpa: The Rise",
+    "description": "A rugged red sandalwood smuggler's journey.",
+    "price": 150,
+    "showTime": "2026-12-09T19:30:00",
+    "posterKey": "posters/pushpa.jpg",
+    "posterUrl": "/posters/pushpa.jpg"
+  },
+  {
+    "id": "seed-kgf",
+    "title": "KGF Chapter 1",
+    "description": "A tale of power and revenge.",
+    "price": 150,
+    "showTime": "2026-12-09T20:00:00",
+    "posterKey": "posters/kgf.jpg",
+    "posterUrl": "/posters/kgf.jpg"
+  },
+  {
+    "id": "seed-animal",
+    "title": "Animal",
+    "description": "A father's love, a son's rebellion.",
+    "price": 150,
+    "showTime": "2026-12-09T20:30:00",
+    "posterKey": "posters/animal.jpg",
+    "posterUrl": "/posters/animal.jpg"
+  },
+  {
+    "id": "seed-sita-ramam",
+    "title": "Sita Ramam",
+    "description": "A timeless love story.",
+    "price": 150,
+    "showTime": "2026-12-09T21:00:00",
+    "posterKey": "posters/sita-ramam.jpg",
+    "posterUrl": "/posters/sita-ramam.jpg"
+  },
+  {
+    "id": "seed-dhurandhar",
+    "title": "Dhurandhar",
+    "description": "A story of courage and chaos.",
+    "price": 150,
+    "showTime": "2026-12-09T21:30:00",
+    "posterKey": "posters/dhurandhar.jpg",
+    "posterUrl": "/posters/dhurandhar.jpg"
+  },
+  {
+    "id": "seed-jailer",
+    "title": "Jailer",
+    "description": "A man with a mission.",
+    "price": 150,
+    "showTime": "2026-12-09T22:00:00",
+    "posterKey": "posters/jailer.jpg",
+    "posterUrl": "/posters/jailer.jpg"
+  },
+  {
+    "id": "seed-leo",
+    "title": "Leo",
+    "description": "A bloody adventure.",
+    "price": 150,
+    "showTime": "2026-12-09T22:30:00",
+    "posterKey": "posters/leo.jpg",
+    "posterUrl": "/posters/leo.jpg"
+  },
+  {
+    "id": "seed-devara",
+    "title": "Devara",
+    "description": "A journey of bravery.",
+    "price": 150,
+    "showTime": "2026-12-09T23:00:00",
+    "posterKey": "posters/devara.jpg",
+    "posterUrl": "/posters/devara.jpg"
+  },
+  {
+    "id": "seed-game-changer",
+    "title": "Game Changer",
+    "description": "A leader with a vision.",
+    "price": 150,
+    "showTime": "2026-12-10T18:30:00",
+    "posterKey": "posters/game-changer.jpg",
+    "posterUrl": "/posters/game-changer.jpg"
+  },
+  {
+    "id": "seed-salaar",
+    "title": "Salaar",
+    "description": "A battle for survival.",
+    "price": 150,
+    "showTime": "2026-12-10T21:00:00",
+    "posterKey": "posters/salaar.jpg",
+    "posterUrl": "/posters/salaar.jpg"
+  }
+]
