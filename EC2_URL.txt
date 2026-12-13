@@ -2,13 +2,13 @@ MOVIETIME EC2 WEBSITE URL
 ========================
 
 Website URL:
-http://44.200.237.139:3000
+http://44.200.237.139
 
 Health check URL:
-http://44.200.237.139:3000/api/health
+http://44.200.237.139/api/health
 
 Movie list API URL:
-http://44.200.237.139:3000/api/movies
+http://44.200.237.139/api/movies
 
 IMPORTANT:
 1. This URL uses the EC2 Public IPv4 address provided for this project.
